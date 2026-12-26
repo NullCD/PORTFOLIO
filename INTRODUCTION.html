@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Iverson Mendoza Longa — BS Information Systems student, builder, and designer"
+    />
+    <title>Iverson Mendoza Longa — Portfolio</title>
+    <!-- Tab Icon -->
+    <link rel="icon" type="image/jpeg" href="./images/icon.jpeg" />
+    <link rel="stylesheet" href="./INTRODUCTION.css" />
+    <script src="./INTRODUCTION.js" defer></script>
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <main class="container hud-frame">
+      <div class="hud-topbar anim-item" style="--delay: 0ms">
+        <span class="hud-node">SYS // PORTFOLIO_V1</span>
+        <span class="hud-clock" id="hud-clock">READY</span>
+      </div>
+
+      <header class="hero anim-item" style="--delay: 70ms">
+        <div class="hero-text">
+          <div class="status-row">
+            <span class="status-dot" aria-hidden="true"></span>
+            <p class="eyebrow">Calumpit, Bulacan &bull; BS Information Systems (2023–2027)</p>
+          </div>
+          <h1 id="hero-name" data-text="Iverson Mendoza Longa">Iverson Mendoza Longa</h1>
+          <p class="subtitle">
+            BS Information Systems student at Bulacan Polytechnic College who
+            bridges tech and real-world grit. I combine systems thinking, data
+            encoding, visual graphic design, and hands-on operations experience—while
+            constantly exploring public AI tools and modern workflows to build
+            faster, smarter solutions that actually work.
+          </p>
+          <div class="contact-links">
+            <a
+              href="mailto:iverson.longa@gmail.com"
+              data-copy="iverson.longa@gmail.com"
+              title="Shift+Click to copy"
+            >
+              iverson.longa@gmail.com
+            </a>
+            <span class="dot">&bull;</span>
+            <a href="tel:09216005297" data-copy="09216005297" title="Shift+Click to copy">
+              09216005297
+            </a>
+            <button
+              type="button"
+              class="resume-btn"
+              data-resume-open
+              data-resume-src="./documents/RESUME-IVERSON.pdf"
+            >
+              View Resume
+            </button>
+            <button
+              type="button"
+              class="resume-btn"
+              data-doc-open
+              data-doc-title="PSA Certificate.jpg (View Only)"
+              data-doc-src="./documents/PSA Certificate.jpg"
+            >
+              View PSA
+            </button>
+            <button
+              type="button"
+              class="resume-btn"
+              data-doc-open
+              data-doc-title="IQ_SS.png (View Only)"
+              data-doc-src="./documents/IQ_SS.png"
+            >
+              View IQ
+            </button>
+            <button
+              type="button"
+              class="resume-btn"
+              data-doc-open
+              data-doc-title="ENGLISH TEST.png (View Only)"
+              data-doc-src="./documents/ENGLISH TEST.png"
+            >
+              View English Test
+            </button>
+            <span class="copy-toast" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <div class="avatar-panel" aria-hidden="true">
+          <div class="avatar-ring">
+            <img src="./images/icon.jpeg" alt="" class="avatar-img" />
+          </div>
+          <div class="avatar-meta">
+            <span>ID: IL-2026</span>
+            <span class="avatar-tag">ONLINE</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="path-section">
+        <p class="section-label anim-item" style="--delay: 160ms">
+          Explore My Work <span class="kbd-hint">Press 1 or 2</span>
+        </p>
+        <div class="path-grid">
+          <a
+            href="./PROGRAMMER/INTRO.html"
+            class="path-card anim-item"
+            data-hotkey="1"
+            style="--delay: 230ms"
+          >
+            <div class="card-top">
+              <span class="tag">01 // Tech &amp; Systems</span>
+              <span class="chip">DEV</span>
+            </div>
+            <h2>Programmer</h2>
+            <p>
+              Information Systems projects, FuturePath capstone, web development,
+              AI tools, and cybersecurity fundamentals.
+            </p>
+            <span class="cta">Enter Programmer <span class="arrow">&rarr;</span></span>
+          </a>
+
+          <a
+            href="./OUTSIDE/INTRO.html"
+            class="path-card anim-item"
+            data-hotkey="2"
+            style="--delay: 310ms"
+          >
+            <div class="card-top">
+              <span class="tag">02 // Experience &amp; Design</span>
+              <span class="chip">OPS</span>
+            </div>
+            <h2>Outside</h2>
+            <p>
+              Real-world work experience, government OJT &amp; immersion, operations,
+              and visual graphic design.
+            </p>
+            <span class="cta">Enter Outside <span class="arrow">&rarr;</span></span>
+          </a>
+        </div>
+      </section>
+
+      <footer class="footer anim-item" style="--delay: 380ms">
+        <p>&copy; <span id="year">2026</span> Iverson Mendoza Longa. All rights reserved.</p>
+      </footer>
+    </main>
+
+    <!-- Same-tab Resume Modal (native PDF viewer controls only) -->
+    <dialog id="resume-modal" class="resume-modal" aria-labelledby="resume-modal-title">
+      <div class="resume-modal-header">
+        <h2 id="resume-modal-title">RESUME-IVERSON.pdf</h2>
+        <div class="resume-modal-actions">
+          <a
+            href="./documents/RESUME-IVERSON.pdf"
+            download="RESUME-IVERSON.pdf"
+            class="modal-action"
+          >
+            Download PDF
+          </a>
+          <button
+            type="button"
+            class="modal-close"
+            data-resume-close
+            aria-label="Close resume modal"
+          >
+            &times;
+          </button>
+        </div>
+      </div>
+      <div class="resume-modal-body">
+        <iframe
+          id="resume-frame"
+          title="Iverson Mendoza Longa Resume PDF"
+          loading="lazy"
+        ></iframe>
+        <p class="resume-fallback">
+          If the PDF doesn't display in your browser,
+          <a href="./documents/RESUME-IVERSON.pdf" download="RESUME-IVERSON.pdf"
+            >download it here</a
+          >.
+        </p>
+      </div>
+    </dialog>
+
+    <!-- View-only Document / Certificate Modal (zoom + pan) -->
+    <dialog id="doc-modal" class="resume-modal" aria-labelledby="doc-modal-title">
+      <div class="resume-modal-header">
+        <h2 id="doc-modal-title">PSA Certificate.jpg</h2>
+        <div class="resume-modal-actions">
+          <div class="zoom-controls" aria-label="Document zoom controls">
+            <button
+              type="button"
+              class="zoom-btn"
+              data-doc-zoom-out
+              aria-label="Zoom out document"
+            >
+              &minus;
+            </button>
+            <span class="zoom-readout" id="doc-zoom-readout">100%</span>
+            <button
+              type="button"
+              class="zoom-btn"
+              data-doc-zoom-in
+              aria-label="Zoom in document"
+            >
+              +
+            </button>
+            <button
+              type="button"
+              class="zoom-btn"
+              data-doc-zoom-reset
+              aria-label="Reset document zoom"
+            >
+              Reset
+            </button>
+          </div>
+          <button
+            type="button"
+            class="modal-close"
+            data-doc-close
+            aria-label="Close document preview"
+          >
+            &times;
+          </button>
+        </div>
+      </div>
+      <div class="resume-modal-body doc-view-only" id="doc-stage">
+        <img
+          id="doc-preview-img"
+          alt="Document preview"
+          draggable="false"
+        />
+      </div>
+    </dialog>
+  </body>
+</html>

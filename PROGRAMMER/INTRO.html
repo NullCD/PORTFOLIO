@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Programmer track — Iverson Mendoza Longa (BS Information Systems)"
+    />
+    <title>Programmer Track — Iverson Mendoza Longa</title>
+    <!-- Tab Icon -->
+    <link rel="icon" type="image/jpeg" href="../images/icon.jpeg" />
+    <link rel="stylesheet" href="./INTRO.css" />
+    <script src="./INTRO.js" defer></script>
+  </head>
+  <body>
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-glow" aria-hidden="true"></div>
+
+    <main class="container hud-frame">
+      <div class="hud-topbar anim-item" style="--delay: 0ms">
+        <a href="../INTRODUCTION.html" class="back-link"
+          >&larr; Hub <span class="kbd-hint">Esc</span></a
+        >
+        <span class="hud-node">SYS // TRACK_01_PROGRAMMER</span>
+        <span class="hud-clock" id="hud-clock">TIME // --:--:--</span>
+      </div>
+
+      <header class="page-hero anim-item" style="--delay: 70ms">
+        <div class="status-row">
+          <span class="status-dot" aria-hidden="true"></span>
+          <p class="eyebrow">01 // Tech &amp; Systems &bull; BSIS Track</p>
+        </div>
+        <h1>Programmer</h1>
+        <p class="subtitle">
+          From 1st-year C console logic and a 2nd-year C++ Word Scrabble RPG to
+          3rd-year Attendance Catch in C# and my 4th-year PHP capstone project,
+          FuturePath.
+        </p>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button type="button" class="filter-btn is-active" data-filter="all">
+            All
+          </button>
+          <button type="button" class="filter-btn" data-filter="c-console">
+            C / Console
+          </button>
+          <button type="button" class="filter-btn" data-filter="cpp-game">
+            C++ / Game
+          </button>
+          <button type="button" class="filter-btn" data-filter="csharp-sys">
+            C# / Systems
+          </button>
+          <button type="button" class="filter-btn" data-filter="php-capstone">
+            PHP / Capstone
+          </button>
+        </div>
+      </header>
+
+      <section class="projects-section" aria-labelledby="projects-heading">
+        <div class="section-head anim-item" style="--delay: 140ms">
+          <h2 id="projects-heading">Builds &amp; Foundations</h2>
+        </div>
+
+        <div class="project-grid">
+          <!-- 1st Year: C Console Banking & Store Kiosk -->
+          <article
+            class="project-card anim-item"
+            data-category="c-console"
+            style="--delay: 200ms"
+          >
+            <div class="card-top">
+              <span class="tag">PRJ-01 // 1ST YEAR ORIGIN</span>
+              <span class="chip">C LANG</span>
+            </div>
+            <h3>Console Banking &amp; Store Kiosk</h3>
+            <p>
+              My very first program built while learning C fundamentals and
+              Information Systems basics. Simulated a kiosk-style account with
+              a main balance, a savings bucket, and store checkout deductions.
+            </p>
+            <ul class="spec-list">
+              <li>
+                <strong>Source File:</strong> <code>documents/1st-year.c</code>
+              </li>
+              <li>
+                <strong>Account State:</strong> Balance &amp; savings tracking
+              </li>
+              <li>
+                <strong>Commerce Flow:</strong> Balance-backed store purchases
+              </li>
+            </ul>
+            <div class="card-footer">
+              <span class="status-pill">ARCHIVED // CONSOLE</span>
+              <div class="card-actions">
+                <a
+                  href="../documents/1st-year.c"
+                  download="1st-year.c"
+                  class="detail-btn detail-btn--ghost"
+                >
+                  Download .c
+                </a>
+                <button
+                  type="button"
+                  class="detail-btn detail-btn--ghost"
+                  data-project-open="kiosk"
+                >
+                  View Code
+                </button>
+                <button type="button" class="detail-btn" data-kiosk-open>
+                  Run Kiosk &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2nd Year: C++ 6x6 Word Scrabble RPG -->
+          <article
+            class="project-card anim-item"
+            data-category="cpp-game"
+            style="--delay: 270ms"
+          >
+            <div class="card-top">
+              <span class="tag">PRJ-02 // 2ND YEAR FINAL</span>
+              <span class="chip">C++</span>
+            </div>
+            <h3>Word Scrabble RPG (6&times;6)</h3>
+            <p>
+              Final project built in C++ featuring linear progression from Level
+              1 to Level 10. Each stage presents an enemy and a 6&times;6 letter
+              grid—form words from the provided tiles to deal length-based
+              damage, earn points, and protect your life.
+            </p>
+            <ul class="spec-list">
+              <li>
+                <strong>Source File:</strong> <code>documents/2nd-year.cpp</code>
+              </li>
+              <li>
+                <strong>Board Layout:</strong> 6&times;6 ASCII letter matrix
+              </li>
+              <li>
+                <strong>Progression:</strong> Lvl 1&ndash;10, HP, Lives &amp; Score
+              </li>
+            </ul>
+            <div class="card-footer">
+              <span class="status-pill">FINAL // CONSOLE RPG</span>
+              <div class="card-actions">
+                <a
+                  href="../documents/2nd-year.cpp"
+                  download="2nd-year.cpp"
+                  class="detail-btn detail-btn--ghost"
+                >
+                  Download .cpp
+                </a>
+                <button
+                  type="button"
+                  class="detail-btn detail-btn--ghost"
+                  data-project-open="scrabble"
+                >
+                  View Code
+                </button>
+                <button type="button" class="detail-btn" data-scrabble-open>
+                  Play 6&times;6 &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3rd Year: Attendance Catch System Representation (C#) -->
+          <article
+            class="project-card anim-item"
+            data-category="csharp-sys"
+            style="--delay: 320ms"
+          >
+            <div class="card-top">
+              <span class="tag">PRJ-03 // 3RD YEAR SYSTEM</span>
+              <span class="chip">C#</span>
+            </div>
+            <h3>Attendance Catch</h3>
+            <p>
+              C# attendance logging system where entering an ID and password
+              records attendance, triggers a camera snapshot of the person
+              logging in, and stores the record and photo in Microsoft Access.
+              Later upgraded with QR scan input while keeping manual ID/password
+              entry accessible.
+            </p>
+            <ul class="spec-list">
+              <li>
+                <strong>Stack:</strong> C# desktop app + MS Access DB
+              </li>
+              <li>
+                <strong>Auth Modes:</strong> QR scan &amp; manual ID + Password
+              </li>
+              <li>
+                <strong>Verification:</strong> Auto camera capture on check-in
+              </li>
+            </ul>
+            <div class="card-footer">
+              <span class="status-pill">DECK // ARCHITECTURE</span>
+              <div class="card-actions">
+                <button
+                  type="button"
+                  class="detail-btn"
+                  data-attendance-open
+                >
+                  View Deck &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4th Year: FuturePath Capstone Project (PHP - In Progress) -->
+          <article
+            class="project-card anim-item"
+            data-category="php-capstone"
+            style="--delay: 370ms"
+          >
+            <div class="card-top">
+              <span class="tag">PRJ-04 // 4TH YEAR CAPSTONE</span>
+              <span class="chip">PHP</span>
+            </div>
+            <h3>FuturePath</h3>
+            <p>
+              An AI-powered career decision support system for academic guidance
+              and counseling at Bulacan Polytechnic College (BPC). Currently in
+              active development to assist students with degree/career guidance,
+              counseling appointments, and follow-up support.
+            </p>
+            <ul class="spec-list">
+              <li>
+                <strong>Stack:</strong> PHP web platform + AI decision support
+              </li>
+              <li>
+                <strong>Core Modules:</strong> Guidance, scheduling &amp; retention
+              </li>
+              <li>
+                <strong>Status:</strong> In development (4th-year capstone)
+              </li>
+            </ul>
+            <div class="card-footer">
+              <span class="status-pill">WIP // CAPSTONE DECK</span>
+              <div class="card-actions">
+                <button
+                  type="button"
+                  class="detail-btn"
+                  data-futurepath-open
+                >
+                  View Deck &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <footer class="footer anim-item" style="--delay: 420ms">
+        <p>
+          &copy; <span id="year">2026</span> Iverson Mendoza Longa. Programmer
+          Track.
+        </p>
+        <a href="../OUTSIDE/INTRO.html" class="next-track"
+          >Next: Outside Track (2) &rarr;</a
+        >
+      </footer>
+    </main>
+
+    <!-- Project Source / Notes Modal -->
+    <dialog
+      id="project-modal"
+      class="project-modal"
+      aria-labelledby="project-modal-title"
+    >
+      <div class="modal-header">
+        <h2 id="project-modal-title">Source Code</h2>
+        <div class="card-actions">
+          <a
+            id="project-download-link"
+            href="../documents/1st-year.c"
+            download="1st-year.c"
+            class="detail-btn detail-btn--ghost"
+          >
+            Download
+          </a>
+          <button
+            type="button"
+            class="modal-close"
+            data-project-close
+            aria-label="Close modal"
+          >
+            &times;
+          </button>
+        </div>
+      </div>
+      <div id="project-modal-body" class="modal-body"></div>
+    </dialog>
+
+    <!-- Interactive Console Kiosk Simulator (mirrors 1st-year.c) -->
+    <dialog
+      id="kiosk-modal"
+      class="project-modal kiosk-modal"
+      aria-labelledby="kiosk-modal-title"
+    >
+      <div class="modal-header">
+        <h2 id="kiosk-modal-title">LIVE RUN // 1st-year.c</h2>
+        <div class="card-actions">
+          <a
+            href="../documents/1st-year.c"
+            download="1st-year.c"
+            class="detail-btn detail-btn--ghost"
+          >
+            Download .c
+          </a>
+          <button
+            type="button"
+            class="modal-close"
+            data-kiosk-close
+            aria-label="Close kiosk simulator"
+          >
+            &times;
+          </button>
+        </div>
+      </div>
+      <div class="modal-body kiosk-body">
+        <div class="kiosk-ledger" aria-live="polite">
+          <div class="ledger-box">
+            <span class="ledger-label">ACCOUNT BALANCE</span>
+            <strong id="kiosk-balance">&#8369;1,000.00</strong>
+          </div>
+          <div class="ledger-box">
+            <span class="ledger-label">SAVINGS BUCKET</span>
+            <strong id="kiosk-savings">&#8369;500.00</strong>
+          </div>
+          <div class="ledger-box">
+            <span class="ledger-label">CART TOTAL</span>
+            <strong id="kiosk-cart">&#8369;0.00</strong>
+          </div>
+        </div>
+
+        <div class="kiosk-controls">
+          <div class="kiosk-row">
+            <label for="kiosk-amount">Amount (&#8369;)</label>
+            <input
+              id="kiosk-amount"
+              type="number"
+              min="1"
+              step="0.01"
+              value="250"
+            />
+            <button
+              type="button"
+              class="detail-btn"
+              data-kiosk-action="deposit"
+            >
+              Deposit
+            </button>
+            <button
+              type="button"
+              class="detail-btn detail-btn--ghost"
+              data-kiosk-action="to-savings"
+            >
+              Move to Savings
+            </button>
+            <button
+              type="button"
+              class="detail-btn detail-btn--ghost"
+              data-kiosk-action="from-savings"
+            >
+              Pull from Savings
+            </button>
+          </div>
+
+          <div class="kiosk-store">
+            <span class="ledger-label">STORE ITEMS (PAID FROM BALANCE)</span>
+            <div class="store-buttons">
+              <button
+                type="button"
+                class="filter-btn"
+                data-store-item="Notebook"
+                data-price="120"
+              >
+                Notebook (&#8369;120)
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-store-item="USB Drive"
+                data-price="350"
+              >
+                USB Drive (&#8369;350)
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-store-item="Coffee Cup"
+                data-price="180"
+              >
+                Coffee Cup (&#8369;180)
+              </button>
+              <button
+                type="button"
+                class="detail-btn"
+                data-kiosk-action="checkout"
+              >
+                Checkout Balance
+              </button>
+              <button
+                type="button"
+                class="detail-btn detail-btn--ghost"
+                data-kiosk-action="reset"
+              >
+                Reset
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <pre id="kiosk-console" class="kiosk-console" aria-live="polite"></pre>
+      </div>
+    </dialog>
+
+    <!-- Interactive 6x6 Word Scrabble RPG Simulator (mirrors 2nd-year.cpp) -->
+    <dialog
+      id="scrabble-modal"
+      class="project-modal kiosk-modal"
+      aria-labelledby="scrabble-modal-title"
+    >
+      <div class="modal-header">
+        <h2 id="scrabble-modal-title">LIVE RUN // 2nd-year.cpp (6&times;6)</h2>
+        <div class="card-actions">
+          <a
+            href="../documents/2nd-year.cpp"
+            download="2nd-year.cpp"
+            class="detail-btn detail-btn--ghost"
+          >
+            Download .cpp
+          </a>
+          <button
+            type="button"
+            class="modal-close"
+            data-scrabble-close
+            aria-label="Close scrabble simulator"
+          >
+            &times;
+          </button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="kiosk-ledger" aria-live="polite">
+          <div class="ledger-box">
+            <span class="ledger-label">STAGE / LEVEL</span>
+            <strong id="scr-level">1 / 10</strong>
+          </div>
+          <div class="ledger-box">
+            <span class="ledger-label">ENEMY HP</span>
+            <strong id="scr-enemy-hp">10</strong>
+          </div>
+          <div class="ledger-box">
+            <span class="ledger-label">PLAYER LIFE</span>
+            <strong id="scr-life">3</strong>
+          </div>
+          <div class="ledger-box">
+            <span class="ledger-label">POINTS</span>
+            <strong id="scr-points">0</strong>
+          </div>
+        </div>
+
+        <pre id="scr-grid" class="scrabble-grid" aria-label="6 by 6 letter grid"></pre>
+
+        <div class="kiosk-row">
+          <label for="scr-word">Word</label>
+          <input
+            id="scr-word"
+            type="text"
+            placeholder="TYPE WORD"
+            autocomplete="off"
+          />
+          <button type="button" class="detail-btn" data-scr-action="attack">
+            Attack
+          </button>
+          <button
+            type="button"
+            class="detail-btn detail-btn--ghost"
+            data-scr-action="reset"
+          >
+            Restart
+          </button>
+        </div>
+
+        <pre id="scr-console" class="kiosk-console" aria-live="polite"></pre>
+      </div>
+    </dialog>
+
+    <!-- Presentation Deck Modal (shared by Attendance Catch & FuturePath) -->
+    <dialog
+      id="attendance-modal"
+      class="project-modal kiosk-modal"
+      aria-labelledby="attendance-modal-title"
+    >
+      <div class="modal-header">
+        <h2 id="attendance-modal-title">
+          DECK // ATTENDANCE CATCH (3RD YEAR &bull; C#)
+        </h2>
+        <button
+          type="button"
+          class="modal-close"
+          data-attendance-close
+          aria-label="Close presentation deck"
+        >
+          &times;
+        </button>
+      </div>
+      <div class="modal-body deck-body">
+        <div class="deck-meta">
+          <span class="chip" id="deck-counter">SLIDE 1 / 5</span>
+          <span class="status-pill" id="deck-tag">OVERVIEW</span>
+        </div>
+
+        <div class="deck-stage" id="deck-stage" aria-live="polite">
+          <!-- Populated by INTRO.js -->
+        </div>
+
+        <div class="deck-nav">
+          <button
+            type="button"
+            class="detail-btn detail-btn--ghost"
+            data-deck-prev
+          >
+            &larr; Prev
+          </button>
+          <div class="deck-dots" id="deck-dots" aria-label="Slide selector"></div>
+          <button type="button" class="detail-btn" data-deck-next>
+            Next &rarr;
+          </button>
+        </div>
+      </div>
+    </dialog>
+  </body>
+</html>
